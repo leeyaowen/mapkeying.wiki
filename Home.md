@@ -1,7 +1,9 @@
 **植株座標輸入程式**  
 進入'座標輸入/座標輸入/bin'將Release資料夾下載後搭配PostgreSQL即可使用  
+(啟動Release中"座標輸入.exe")
 [Postgre安裝及資料庫建立](https://github.com/leeyaowen/mapkeying/wiki/Postgre%E5%AE%89%E8%A3%9D%E5%8F%8A%E8%B3%87%E6%96%99%E5%BA%AB%E5%BB%BA%E7%AB%8B)  
 [各版本載點](https://github.com/leeyaowen/mapkeying/releases)
+
 
 **操作要點  
 1.程式開啟後務必先輸入欲輸入的資料表名稱，並按下鎖定按鈕  
