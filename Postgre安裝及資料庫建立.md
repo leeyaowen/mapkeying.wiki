@@ -11,5 +11,5 @@
 ![](http://i.imgur.com/p7VDJiy.jpg)  
 7.至constraints設定tag為primary key  
 ![](http://i.imgur.com/027kGcc.jpg)  
-8.匯入資料(使用csv檔須先轉為UTF-8編碼)  
+8.匯入資料(使用csv檔須先轉為UTF-8編碼)(將csv檔以記事本開啟另存新檔，編碼改為UTF-8，直接存檔)  
 ![](http://i.imgur.com/Aghu3Ef.jpg)
