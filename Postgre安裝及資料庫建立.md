@@ -1,6 +1,6 @@
 1.至postgresql官網下載資料庫軟體  
-請下載9.5版[https://www.enterprisedb.com/downloads/postgres-postgresql-downloads]  
-請下載pgAdmin 3[https://www.pgadmin.org/download/]  
+[請下載9.5版](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)  
+[請下載pgAdmin 3](https://www.pgadmin.org/download/)  
 2.伺服器選擇預設  
 3.密碼輸入2717484  
 4.建立一資料庫名為forest  
